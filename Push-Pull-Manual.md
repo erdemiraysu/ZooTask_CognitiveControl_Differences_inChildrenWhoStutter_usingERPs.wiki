@@ -33,3 +33,7 @@
 * COMMIT THE CHANGES: `git commit -m "commit message"`
 * PUSH THE NEW BRANCH TO REMOTE REPO: `git push -u origin PyannoteTxt-PraatTextGrid-integration`
 * If you want others to see the new branch, you can notify them to run `git fetch` to download the new branch to their local repository.
+
+(Git stash) if you have made changes to ignore otherwise commit them first. 
+`git stash` is a command in Git that allows you to temporarily save your changes and revert your working directory to a clean state. This can be useful if you are working on a branch and need to switch to another branch without committing your changes, or if you have made changes that you are not ready to commit yet but need to work on something else.
+`git stash save "stash message"`
