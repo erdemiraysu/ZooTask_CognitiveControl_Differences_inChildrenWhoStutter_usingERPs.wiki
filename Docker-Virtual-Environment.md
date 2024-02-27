@@ -13,4 +13,6 @@
 * Exit the container's shell by running: `exit`
 
 
+
 * Activate the Virtual Environment: `source /path/to/your/virtual/environment/bin/activate`
+* Open Visual Studio Code from the Terminal: `code .`
