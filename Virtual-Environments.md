@@ -10,7 +10,7 @@
 * INSTALL ipykernel `conda install ipykernel`
 * REGISTER THE KERNEL SPEC WITH JUPYTER: `ipython kernel install --user --name=newenv` YOU CAN PICK ANY NAME HERE -WHATEVER YOU WANT TO SHOW UP IN THE KERNEL.
 * Now newenv will be displayed in your list of kernels (no need to restart Jupyter Notebook — just reload the page in your browser)
-* When you want to un-register that kernel spec (remove the environment’s kernel from the list of available kernels) `jupyter kernelspec uninstall new-env`
+* When you want to un-register that kernel spec (remove the environment’s kernel from the list of available kernels) `jupyter kernelspec uninstall newenv`
 
 ## DOCKER
 * Access the Docker Container: `docker exec -it <container_name_or_id> bash`
