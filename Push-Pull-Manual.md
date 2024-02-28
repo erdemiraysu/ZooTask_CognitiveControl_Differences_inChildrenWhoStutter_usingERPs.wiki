@@ -17,6 +17,7 @@
 * OPEN PULL REQUEST ON GITHUB!
 
 ## How to push pull from a repo you are already part of:
+***
 * CLONE THE REPO ONCE AND THEN BEFORE CREATING A NEW BRANCH ONLY PULL
 * NAVIGATE TO THE FOLDER TO THE CLONED REPO
 * FETCH THE REPO: `git fetch` (download the latest changes from the remote repository into your local repository.)
@@ -27,13 +28,22 @@
 
 `git fetch` is useful for downloading the latest changes without automatically merging them with your local branch, while `git pull` is useful for downloading and merging the changes automatically. It is generally recommended to use `git fetch` if you want to review the changes before merging them and use `git pull` if you are sure you want to merge the changes immediately.
 
+
+## How to work on a branch and push:
+***
 * CREATE A NEW LOCAL BRANCH: `git checkout -b PyannoteTxt-PraatTextGrid-integration`
 * MAKE THE CHANGES TO THE FILES:
-* STAGE THE CHANGES IN YOUR WORKING DIRECTORY `git add .`
-* COMMIT THE CHANGES: `git commit -m "commit message"`
-* PUSH THE NEW BRANCH TO REMOTE REPO: `git push -u origin PyannoteTxt-PraatTextGrid-integration`
-* If you want others to see the new branch, you can notify them to run `git fetch` to download the new branch to their local repository.
 
-(Git stash) if you have made changes to ignore otherwise commit them first. 
+The staging area is a place where you can review and prepare your changes before committing them to the repository. Adding files to the staging area allows you to selectively choose which changes you want to include in the next commit. This is useful when you have made changes to multiple files, but only want to commit some of them.
+
+* STAGE THE CHANGES IN YOUR WORKING DIRECTORY FOR ALL FILES `git add .` OR
+* STAGE THE CHANGES IN YOUR WORKING DIRECTORY FOR SPECIFIC FILES `git add 01-pyannote-diarization.ipynb` 02-txt-textgrid-transformation.ipynb Data` (You can add folders too) (you can use several `git add filename` commands separately too)
+* COMMIT THE CHANGES: `git commit -m "commit message"` (If you added multiple files to the stage the commit message will be relevant for all of them)
+* MAKE SURE YOU ARE ON THE BRANCH: `git branch`
+* PUSH THE NEW BRANCH TO REMOTE REPO: Use this if you are pushing for the first time `git push --set-upstream origin pyannote-praat-integration`, for later pushes `git push` will be sufficient.
+
+***
+* If you want others to see the new branch, you can notify them to run `git fetch` to download the new branch to their local repository.
+* (Git stash) if you have made changes to ignore otherwise commit them first. 
 `git stash` is a command in Git that allows you to temporarily save your changes and revert your working directory to a clean state. This can be useful if you are working on a branch and need to switch to another branch without committing your changes, or if you have made changes that you are not ready to commit yet but need to work on something else.
 `git stash save "stash message"`
