@@ -57,6 +57,6 @@ The staging area is a place where you can review and prepare your changes before
 
 ## how to delete a file from remote repo and still be in synch
 ***
-* Go to the branch on github, click on the file you need to delete": Data folder in this case.
+* Go to the branch on github, click on the file you need to delete: "Data" folder in this case.
 * Using ... on the right hand corder click "delete directory"
 * Pull the changes back to your local so you would still be able to add and commit: `git pull`
