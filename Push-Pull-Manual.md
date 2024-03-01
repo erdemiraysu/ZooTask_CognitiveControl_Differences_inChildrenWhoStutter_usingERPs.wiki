@@ -47,3 +47,9 @@ The staging area is a place where you can review and prepare your changes before
 * (Git stash) if you have made changes to ignore otherwise commit them first. 
 `git stash` is a command in Git that allows you to temporarily save your changes and revert your working directory to a clean state. This can be useful if you are working on a branch and need to switch to another branch without committing your changes, or if you have made changes that you are not ready to commit yet but need to work on something else.
 `git stash save "stash message"`
+
+
+## How to interact with someone else's branch? Let's say I need to rebuild docker container using the requirements.txt built by another person in a different branch
+***
+* GO TO THE REMOTE BRANCH - YOU NEED TO USE --track origin since you cannot see that branch locally yet `git checkout --track origin/docker_fixe`
+* LIST THE FILES INCLUDING THE HIDDEN ONES `git ls -a`
