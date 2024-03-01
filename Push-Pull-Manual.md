@@ -59,4 +59,5 @@ The staging area is a place where you can review and prepare your changes before
 ***
 * Go to the branch on github, click on the file you need to delete: "Data" folder in this case.
 * Using ... on the right hand corder click "delete directory"
+* Make sure you are on the remote repo: `git branch`
 * Pull the changes back to your local so you would still be able to add and commit: `git pull`
