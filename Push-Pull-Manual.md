@@ -53,3 +53,10 @@ The staging area is a place where you can review and prepare your changes before
 ***
 * GO TO THE REMOTE BRANCH - YOU NEED TO USE --track origin since you cannot see that branch locally yet `git checkout --track origin/docker_fixe`
 * LIST THE FILES INCLUDING THE HIDDEN ONES `git ls -a`
+
+
+## how to delete a file from remote repo and still be in synch
+***
+* Go to the branch on github, click on the file you need to delete": Data folder in this case.
+* Using ... on the right hand corder click "delete directory"
+* Pull the changes back to your local so you would still be able to add and commit: `git pull`
