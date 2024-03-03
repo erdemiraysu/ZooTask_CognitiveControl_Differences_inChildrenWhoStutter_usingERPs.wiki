@@ -1,10 +1,8 @@
 ## Git Basics:
-**Git**: Git is a distributed version control system that tracks changes to files in a project. It allows developers to work on code independently, merge changes, and revert to previous versions.
-
-**GitHub**: GitHub is a web-based platform that hosts Git repositories. It provides collaboration features like issue tracking, pull requests, and project management tools. Developers use GitHub to share code, collaborate on projects, and contribute to open-source software.
-** Branches: They represent an independent line of development, allowing you to work on different features, experiments, or fixes without affecting the main codebase. Multiple developers can work on different branches simultaneously, allowing for parallel development. 
-Create a Branch: When you want to work on a new feature or fix a bug, you typically create a new branch in your local repository to isolate your changes.
-- Make Changes, Push Branch, Create a Merge Request, Review Process, Merge
+* **Git**: Git is a distributed version control system that tracks changes to files in a project. It allows developers to work on code independently, merge changes, and revert to previous versions.
+* **GitHub**: GitHub is a web-based platform that hosts Git repositories. It provides collaboration features like issue tracking, pull requests, and project management tools. Developers use GitHub to share code, collaborate on projects, and contribute to open-source software.
+* ** Branches: They represent an independent line of development, allowing you to work on different features, experiments, or fixes without affecting the main codebase. Multiple developers can work on different branches simultaneously, allowing for parallel development. 
+Create a Branch: When you want to work on a new feature or fix a bug, you typically create a new branch in your local repository to isolate your changes. - Make Changes, Push Branch, Create a Merge Request, Review Process, Merge
 
 ***
 * Create a New Git Repository "git_practice": Public + readme 
