@@ -17,7 +17,7 @@
 * Commit changes `git commit -m "added a new notebook"`
 * Push changes to remote `git push`
 * Check with `git status`
-* If you ever manually delete something from remote repo, make sure to use `git pull` so that local and remote are still in synch.
+* If you ever manually delete something from remote repo, make sure to use `git pull` so that local and remote are still in synch. Git pull automatically merges the changes with your local branch. 
 
 
 * See which branch you're in and all branches: `git branch`
@@ -25,6 +25,8 @@
 * Create new branch and checkout to that: `git checkout -b <new-branch-name>`
 * Only checkout to that branch `git checkout <branch-name>`
 
+* Use git commit to permanently save changes to tracked files in your repository.
+Use git stash to temporarily store changes that are not ready to be committed, allowing you to switch tasks or branches without losing your work.
 
 ## How to push pull from a repo you do not own:
 ***
