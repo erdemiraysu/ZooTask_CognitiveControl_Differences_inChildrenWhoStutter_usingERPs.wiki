@@ -4,10 +4,21 @@
  -  Or create by using command line:
 ![Screenshot 2024-03-03 at 2 17 43 PM](https://github.com/erdemiraysu/ZooTask_CognitiveControl_Differences_inChildrenWhoStutter_usingERPs/assets/61121277/3736bfbf-1467-46d2-ac13-926bf3446fb8)
 * Create a new directory for your repo by navigating to the appropriate directory
+
+***
+
 * Create a new folder `mkdir git_practice`
 * Go to the folder: `cd git_practice`
 * Initialize this folder as a git repository: `git init`
-
+* Make a change in README.md and `git pull origin` to make sure the local and remote are in synch.
+* Inside the folder directory `jupyter notebook` and manually add new and save OR
+* Create a new file like this: `jupyter notebook <NotebookName>.ipynb`
+* Stage changes: `git add .` (stage all changes)  or specific `git add XXXX.ipynb`
+* Commit changes `git commit -m "added a new notebook"`
+* Push changes to remote `git push`
+* Check with `git status`
+* If you ever manually delete something from remote repo, make sure to use `git pull` so that local and remote are still in synch.
+* `git branch`
 
 
 ## How to push pull from a repo you do not own:
