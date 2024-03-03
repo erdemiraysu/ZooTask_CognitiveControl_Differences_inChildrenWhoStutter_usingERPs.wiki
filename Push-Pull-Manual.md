@@ -18,7 +18,12 @@
 * Push changes to remote `git push`
 * Check with `git status`
 * If you ever manually delete something from remote repo, make sure to use `git pull` so that local and remote are still in synch.
-* `git branch`
+
+
+* See which branch you're in and all branches: `git branch`
+* To see all remote and local branches `git branch -a` 
+* Create new branch and checkout to that: `git checkout -b <new-branch-name>`
+* Only checkout to that branch `git checkout <branch-name>`
 
 
 ## How to push pull from a repo you do not own:
