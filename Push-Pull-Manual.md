@@ -24,6 +24,7 @@
 * To see all remote and local branches `git branch -a` 
 * Create new branch and checkout to that: `git checkout -b <new-branch-name>`
 * Only checkout to that branch `git checkout <branch-name>`
+* PUSH THE NEW BRANCH TO REMOTE REPO: Use this if you are pushing for the first time git push --set-upstream origin pyannote-praat-integration, for later pushes `git push` will be sufficient.
 
 * Use git commit to permanently save changes to tracked files in your repository.
 Use git stash to temporarily store changes that are not ready to be committed, allowing you to switch tasks or branches without losing your work.
