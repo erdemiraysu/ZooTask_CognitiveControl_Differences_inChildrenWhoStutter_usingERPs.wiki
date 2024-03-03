@@ -15,6 +15,7 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 * Virtual Environments: Anaconda allows users to create and manage isolated environments, called conda environments, which contain different sets of packages and dependencies for different projects.
 
 ## VIRTUAL ENVIRONMENTS:
+https://github.com/learn-co-curriculum/dsc-data-science-env-config
 * Virtual environments are important for isolating project dependencies and ensuring reproducibility.
 * Isolation: Virtual environments create isolated environments for each project, preventing conflicts between package versions and system-wide dependencies.
 * Reproducibility: By encapsulating project dependencies, virtual environments ensure that others can replicate your development environment, making collaboration easier and reducing compatibility issues.
