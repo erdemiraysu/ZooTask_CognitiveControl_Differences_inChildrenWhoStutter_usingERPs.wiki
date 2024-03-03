@@ -1,3 +1,15 @@
+## Git Basics:
+***
+* Create a New Git Repository "git_practice": Public + readme 
+ -  Or create by using command line:
+![Screenshot 2024-03-03 at 2 17 43 PM](https://github.com/erdemiraysu/ZooTask_CognitiveControl_Differences_inChildrenWhoStutter_usingERPs/assets/61121277/3736bfbf-1467-46d2-ac13-926bf3446fb8)
+* Create a new directory for your repo by navigating to the appropriate directory
+* Create a new folder `mkdir git_practice`
+* Go to the folder: `cd git_practice`
+* Initialize this folder as a git repository: `git init`
+
+
+
 ## How to push pull from a repo you do not own:
 ***
 
