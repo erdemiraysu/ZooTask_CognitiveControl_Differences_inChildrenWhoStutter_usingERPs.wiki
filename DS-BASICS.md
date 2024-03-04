@@ -1,12 +1,6 @@
 ## Colab Basics:
 * Google Colab, short for Google Colaboratory, is a free cloud-based platform that provides an interactive environment for writing and executing Python code. It allows users to run Python notebooks directly in their web browser without needing to install any software locally. Colab offers integration with Google Drive and provides access to GPU and TPU resources for accelerating computation. 
 
-* Connecting to a hosted runtime in Google Colab means establishing a connection between your Colab notebook and a remote virtual machine (VM) that is already set up with the necessary software and libraries for running your code.
-* Open from Prep
-* Save to Drive or Download.
-* Can upload data files - need to.
-* If you have it locally saved and have anaconda installed open it locally on the webbrowser using terminal.
-
 ## Jupyter notebook Basics:
 Jupyter Notebooks are interactive computing environments that allow users to create and share documents containing live code, equations, visualizations, and narrative text. They support various programming languages, with Python being the most popular.
 * Code Cells: Users can write and execute code in cells, which can be individually run to see the output. 
@@ -15,9 +9,23 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 * Support for Various Kernels: Jupyter Notebooks support multiple programming languages through different kernels, enabling users to work with languages such as Python, R, Julia, and more in the same notebook.
 * Collaboration: Notebooks can be easily shared and collaborated on through platforms like JupyterHub, GitHub, and Google Colab, fostering teamwork and knowledge sharing.
 
-GO OVER Introduction to Variables opened directly from FLATIRON: Numeric Types and Booleans TEACH HOW TO USE AI?
-GO OVER Your First Jupyter Notebook by uploading. 
-!pip freeze
+* Open from Prep
+* Connecting to a **hosted runtime** in Google Colab means establishing a connection between your Colab notebook and a remote virtual machine (VM) that is already set up with the necessary software and libraries for running your code.
+* `!pip freeze`
+* `!pip install`
+* Save to Drive or Download.
+* Can upload data files - need to.
+* If you have it locally saved and have anaconda installed open it locally on the webbrowser using terminal.
+
+
+* GO OVER Introduction to Variables opened directly from FLATIRON: Numeric Types and Booleans TEACH HOW TO USE AI?
+* GO OVER Your First Jupyter Notebook by uploading. 
+* `!pip freeze`
+
+
+
+
+
 
 
 ## ANACONDA:
