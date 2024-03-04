@@ -125,6 +125,10 @@ Create a Branch: When you want to work on a new feature or fix a bug, you typica
 Use git stash to temporarily store changes that are not ready to be committed, allowing you to switch tasks or branches without losing your work.
 
 
+* Stash Changes: You can stash the changes to the file, which temporarily shelves them and allows you to continue working without committing them. To stash changes to the notebook file, you can use the following command:
+`git stash push 01-pyannote-diarization.ipynb`
+* Reset Changes: You can reset the changes to the file, effectively reverting it to the state it was in when you last committed changes to it. To reset changes to the notebook file, you can use the following command:
+`git checkout -- 01-pyannote-diarization.ipynb`
 ***
 ***
 ***
