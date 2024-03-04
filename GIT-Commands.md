@@ -9,9 +9,10 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 * Support for Various Kernels: Jupyter Notebooks support multiple programming languages through different kernels, enabling users to work with languages such as Python, R, Julia, and more in the same notebook.
 * Collaboration: Notebooks can be easily shared and collaborated on through platforms like JupyterHub, GitHub, and Google Colab, fostering teamwork and knowledge sharing.
 
-## HAVE the perseverance to finish the job
-My advise - understand all of it so you can set things up again
-TAKE NOTES FOR STEPS YOU HAVE TAKEN. 
+GO OVER Introduction to Variables opened directly from FLATIRON: Numeric Types and Booleans TEACH HOW TO USE AI?
+GO OVER YOur First Juptert Notebook by uploading. 
+
+!pip freeze
 
 ## ANACONDA:
 * Anaconda is a popular open-source distribution of the Python and R programming languages.
@@ -24,7 +25,11 @@ TAKE NOTES FOR STEPS YOU HAVE TAKEN.
 * DO NOT clutter the global Python environment with unnecessary packages.
 * Reproducibility: By encapsulating project dependencies, virtual environments ensure that others can replicate your development environment, making collaboration easier and reducing compatibility issues.
 
-## Git Basics:
+## HAVE the perseverance to finish the job
+My advise - understand all of it so you can set things up again
+TAKE NOTES FOR STEPS YOU HAVE TAKEN. 
+
+## OPEN JUPYTER NOTEBOOK LOCALLY AND Git Basics:
 * **Git**: Git is a distributed version control system that tracks changes to files in a project. It allows developers to work on code independently, merge changes, and revert to previous versions.
 * **GitHub**: GitHub is a web-based platform that hosts Git repositories. It provides collaboration features like issue tracking, pull requests, and project management tools. Developers use GitHub to share code, collaborate on projects, and contribute to open-source software.
 * **Branches**: They represent an independent line of development, allowing you to work on different features, experiments, or fixes without affecting the main codebase. Multiple developers can work on different branches simultaneously, allowing for parallel development. 
