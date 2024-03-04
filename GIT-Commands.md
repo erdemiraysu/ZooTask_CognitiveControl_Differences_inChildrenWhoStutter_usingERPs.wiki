@@ -63,7 +63,6 @@ Create a Branch: When you want to work on a new feature or fix a bug, you typica
 * Check with `git status`
 * If you ever manually delete something from remote repo, make sure to use `git pull` so that local and remote are still in synch. Git pull automatically merges the changes with your local branch. 
 
-
 * See which branch you're in and all branches: `git branch`
 * To see all remote and local branches `git branch -a` 
 * Create new branch and checkout to that: `git checkout -b <new-branch-name>`
@@ -72,6 +71,13 @@ Create a Branch: When you want to work on a new feature or fix a bug, you typica
 
 * Use git commit to permanently save changes to tracked files in your repository.
 Use git stash to temporarily store changes that are not ready to be committed, allowing you to switch tasks or branches without losing your work.
+
+
+***
+***
+***
+
+
 
 
 
