@@ -7,9 +7,6 @@
 * Can upload data files - need to.
 * If you have it locally saved and have anaconda installed open it locally on the webbrowser using terminal.
 
-GO OVER Introduction to Variables opened directly from FLATIRON: Numeric Types and Booleans TEACH HOW TO USE AI?
-GO OVER Your First Jupyter Notebook by uploading. 
-
 ## Jupyter notebook Basics:
 Jupyter Notebooks are interactive computing environments that allow users to create and share documents containing live code, equations, visualizations, and narrative text. They support various programming languages, with Python being the most popular.
 * Code Cells: Users can write and execute code in cells, which can be individually run to see the output. 
@@ -18,9 +15,10 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 * Support for Various Kernels: Jupyter Notebooks support multiple programming languages through different kernels, enabling users to work with languages such as Python, R, Julia, and more in the same notebook.
 * Collaboration: Notebooks can be easily shared and collaborated on through platforms like JupyterHub, GitHub, and Google Colab, fostering teamwork and knowledge sharing.
 
-
-
+GO OVER Introduction to Variables opened directly from FLATIRON: Numeric Types and Booleans TEACH HOW TO USE AI?
+GO OVER Your First Jupyter Notebook by uploading. 
 !pip freeze
+
 
 ## ANACONDA:
 * Anaconda is a popular open-source distribution of the Python and R programming languages.
@@ -37,13 +35,9 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 My advise - understand all of it so you can set things up again
 TAKE NOTES FOR STEPS YOU HAVE TAKEN. 
 
-* You need to start by navigating into this project folder. If you run pwd to print your working directory in your terminal, you should be inside the folder we cloned down
-* `conda env create -f mac_environment.yml`
-* `conda init bash` to initialize a permanent shell 
-* `conda activate learn-env`
-* `conda env list`
+# GO TO OTHER WIKI! ENVIRONMENT SET UP
 
-## OPEN JUPYTER NOTEBOOK LOCALLY AND Git Basics:
+## GIT BASICS
 * **Git**: Git is a distributed version control system that tracks changes to files in a project. It allows developers to work on code independently, merge changes, and revert to previous versions.
 * **GitHub**: GitHub is a web-based platform that hosts Git repositories. It provides collaboration features like issue tracking, pull requests, and project management tools. Developers use GitHub to share code, collaborate on projects, and contribute to open-source software.
 * **Branches**: They represent an independent line of development, allowing you to work on different features, experiments, or fixes without affecting the main codebase. Multiple developers can work on different branches simultaneously, allowing for parallel development. 
