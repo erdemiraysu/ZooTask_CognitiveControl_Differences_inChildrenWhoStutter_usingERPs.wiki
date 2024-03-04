@@ -1,5 +1,7 @@
 ## Colab Basics:
-* Google Colab, short for Google Colaboratory, is a free cloud-based platform that provides an interactive environment for writing and executing Python code. It allows users to run Python notebooks directly in their web browser without needing to install any software locally. Colab offers integration with Google Drive and provides access to GPU and TPU resources for accelerating computation. 
+* Google Colab, short for Google Colaboratory, is a free **cloud-based platform** that provides an interactive environment for writing and executing Python code. 
+* It allows users to **run Python notebooks directly in their web browser without needing to install any software locally**. 
+* Colab offers integration with Google Drive and provides access to GPU and TPU resources for accelerating computation. 
 
 ## Jupyter notebook Basics:
 Jupyter Notebooks are interactive computing environments that allow users to create and share documents containing live code, equations, visualizations, and narrative text. They support various programming languages, with Python being the most popular.
