@@ -68,6 +68,16 @@ TAKE NOTES FOR STEPS YOU HAVE TAKEN.
 * `conda activate learn-env`
 * `conda env list`
 
+## KERNEL vs ENVIRONMENT
+`conda activate learn-env`
+`python -m ipykernel install --user --name learn-env --display-name "Python (learn-env)"`
+***It will be essential to run conda activate learn-env every time you start a new terminal window**
+# Yes, you can have both R code and Python code in the same notebook. To do this, you would indeed need different kernels since R code is executed by an R kernel and Python code is executed by a Python kernel.
+You can install an R kernel for Jupyter Notebook, such as the IRkernel, which allows you to run R code seamlessly alongside Python code in the same notebook. Once you have both kernels installed, you can switch between them as needed to execute code cells written in either language.
+* Kernels: Kernels in Jupyter Notebook provide separate computational engines for executing code written in different programming languages within the same notebook. Each kernel represents a specific language interpreter and environment. Kernels allow you to switch between languages seamlessly and execute code written in different languages within the same notebook.
+* Virtual Environments: Virtual environments, on the other hand, are used to manage packages, dependencies, and configurations within a specific programming language environment (e.g., Python or R). They allow you to isolate different projects or workflows by creating independent environments with their own sets of packages and configurations.
+* In summary, kernels enable multi-language support within Jupyter Notebook, while virtual environments allow for isolation and management of packages and dependencies within a specific programming language environment. They serve complementary roles in creating reproducible and manageable computational workflows
+* Yes, you're correct. An environment can also be used as a kernel, but a kernel itself cannot be an environment
 
 ## GIT BASICS
 * **Git**: Git is a distributed version control system that tracks changes to files in a project. It allows developers to work on code independently, merge changes, and revert to previous versions.
