@@ -44,7 +44,30 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 My advise - understand all of it so you can set things up again
 TAKE NOTES FOR STEPS YOU HAVE TAKEN. 
 
-# GO TO OTHER WIKI! ENVIRONMENT SET UP
+## CONDA
+* `cd /` root
+* `pwd` show me the current directory
+* NAVIGATE TO THE FOLDER YOU WANT THE ENV IN: IDEALLY NOT INSIDE THE REPO FOLDER
+`cd /Users/aysuerdemir/Desktop/Stutter_DSI_Project`
+* CHECK PYTHON VERSION: `python --version` 
+* CREATE THE NEW ENVIRONMENT WITH NEWEST PYTHON: `conda create -n newenv python=3.11`
+* ACTIVATE THE ENV: `conda activate newenv` MAKE SURE NEW ENV SHOWS UP IN THE COMMAND LINE
+* CHECK PYTHON VERSION: `python --version` 
+* CHECK LIST OF ALL PACKAGES: `conda list` 
+* INSTALL ANY OTHER PACKAGES e.g. `pip install numpy jupyter`
+* INSTALL ipykernel `conda install ipykernel`
+* REGISTER THE KERNEL SPEC WITH JUPYTER: `ipython kernel install --user --name=newenv` YOU CAN PICK ANY NAME HERE -WHATEVER YOU WANT TO SHOW UP IN THE KERNEL.
+* Now newenv will be displayed in your list of kernels (no need to restart Jupyter Notebook — just reload the page in your browser)
+* When you want to un-register that kernel spec (remove the environment’s kernel from the list of available kernels) `jupyter kernelspec uninstall newenv`
+
+# USING A GIVEN ENVIRONMENT TXT
+* `git clone https://github.com/learn-co-curriculum/dsc-data-science-env-config.git`
+* You need to start by navigating into this project folder. If you run pwd to print your working directory in your terminal, you should be inside the folder we cloned down.
+* `conda env create -f mac_environment.yml`
+* `conda init bash` to initialize a permanent shell 
+* `conda activate learn-env`
+* `conda env list`
+
 
 ## GIT BASICS
 * **Git**: Git is a distributed version control system that tracks changes to files in a project. It allows developers to work on code independently, merge changes, and revert to previous versions.
