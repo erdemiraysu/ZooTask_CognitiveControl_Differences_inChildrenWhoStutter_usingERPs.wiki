@@ -129,6 +129,10 @@ Use git stash to temporarily store changes that are not ready to be committed, a
 `git stash push 01-pyannote-diarization.ipynb`
 * Reset Changes: You can reset the changes to the file, effectively reverting it to the state it was in when you last committed changes to it. To reset changes to the notebook file, you can use the following command:
 `git checkout -- 01-pyannote-diarization.ipynb`
+
+*To see the differences after the last commit and before the last commit, you can use the git diff command with the shorthand notation HEAD and HEAD^.
+`git diff HEAD^ HEAD`
+`git diff <commit1> <commit2>`
 ***
 ***
 ***
