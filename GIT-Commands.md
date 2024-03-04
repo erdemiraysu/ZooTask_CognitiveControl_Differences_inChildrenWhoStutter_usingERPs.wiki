@@ -1,32 +1,28 @@
 ## Colab Basics:
-* Google Colab, short for Google Colaboratory, is a free cloud-based platform that provides an interactive environment for writing and executing Python code. It allows users to run Python notebooks directly in their web browser without needing to install any software locally. Colab offers integration with Google Drive and provides access to GPU and TPU resources for accelerating computation. It's commonly used for data analysis, machine learning, and collaborative coding projects.
+* Google Colab, short for Google Colaboratory, is a free cloud-based platform that provides an interactive environment for writing and executing Python code. It allows users to run Python notebooks directly in their web browser without needing to install any software locally. Colab offers integration with Google Drive and provides access to GPU and TPU resources for accelerating computation. 
 
 ## Jupyter notebook Basics:
 Jupyter Notebooks are interactive computing environments that allow users to create and share documents containing live code, equations, visualizations, and narrative text. They support various programming languages, with Python being the most popular.
-* Code Cells: Users can write and execute code in cells, which can be individually run to see the output. This allows for an interactive and iterative development process.
-* Markdown Cells: Text can be formatted using Markdown syntax, allowing users to add explanations, documentation, and visualizations alongside their code.
+* Code Cells: Users can write and execute code in cells, which can be individually run to see the output. 
+* Markdown Cells: Text can be formatted using Markdown syntax, add explanations, documentation, and visualizations alongside their code.
 * Rich Outputs: Notebooks can display rich media outputs, including tables, plots, images, and interactive widgets, enhancing the communication of ideas and results.
 * Support for Various Kernels: Jupyter Notebooks support multiple programming languages through different kernels, enabling users to work with languages such as Python, R, Julia, and more in the same notebook.
-* Flexibility: Notebooks are versatile and can be used for various purposes, including data analysis, machine learning experimentation, teaching, and presentations.
 * Collaboration: Notebooks can be easily shared and collaborated on through platforms like JupyterHub, GitHub, and Google Colab, fostering teamwork and knowledge sharing.
-
 
 ## HAVE the perseverance to finish the job
 My advise - understand all of it so you can set things up again
 TAKE NOTES FOR STEPS YOU HAVE TAKEN. 
 
-
 ## ANACONDA:
-* Package Management: Anaconda comes with conda, a powerful package manager that simplifies the installation and management of packages and dependencies.
-* Virtual Environments: Anaconda allows users to create and manage isolated environments, called conda environments, which contain different sets of packages and dependencies for different projects.
+* Anaconda is a popular open-source distribution of the Python and R programming languages.
+* It also comes with its own package manager called Conda: **a powerful package manager** that simplifies the installation and management of packages and dependencies.
 
-## VIRTUAL ENVIRONMENTS:
-https://github.com/learn-co-curriculum/dsc-data-science-env-config
-* Virtual environments are important for isolating project dependencies and ensuring reproducibility.
+## VIRTUAL ENVIRONMENTS: 
+* Anaconda allows users to create and manage isolated environments, called conda environments, which contain different sets of packages and dependencies for different projects.
+* Virtual environments allow you to install project-specific dependencies without affecting the system-wide Python installation without affecting the system-wide Python installation.
 * Isolation: Virtual environments create isolated environments for each project, preventing conflicts between package versions and system-wide dependencies.
+* DO NOT clutter the global Python environment with unnecessary packages.
 * Reproducibility: By encapsulating project dependencies, virtual environments ensure that others can replicate your development environment, making collaboration easier and reducing compatibility issues.
-* Dependency Management: Virtual environments allow you to install project-specific dependencies without affecting the system-wide Python installation, providing better control over package versions and dependencies.
-* Cleaner Development: Using virtual environments keeps your system clean and avoids cluttering the global Python environment with unnecessary packages, leading to a more organized and maintainable development workflow.
 
 ## Git Basics:
 * **Git**: Git is a distributed version control system that tracks changes to files in a project. It allows developers to work on code independently, merge changes, and revert to previous versions.
