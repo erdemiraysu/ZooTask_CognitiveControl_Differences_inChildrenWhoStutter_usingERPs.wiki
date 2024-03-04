@@ -10,6 +10,12 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 * Flexibility: Notebooks are versatile and can be used for various purposes, including data analysis, machine learning experimentation, teaching, and presentations.
 * Collaboration: Notebooks can be easily shared and collaborated on through platforms like JupyterHub, GitHub, and Google Colab, fostering teamwork and knowledge sharing.
 
+
+## HAVE the perseverance to finish the job
+My advise - understand all of it so you can set things up again
+TAKE NOTES FOR STEPS YOU HAVE TAKEN. 
+
+
 ## ANACONDA:
 * Package Management: Anaconda comes with conda, a powerful package manager that simplifies the installation and management of packages and dependencies.
 * Virtual Environments: Anaconda allows users to create and manage isolated environments, called conda environments, which contain different sets of packages and dependencies for different projects.
