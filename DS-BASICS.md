@@ -48,6 +48,8 @@ TAKE NOTES FOR STEPS YOU HAVE TAKEN.
 
 ## CONDA
 * `cd /` root
+*`control c` exits out of notebook
+* `q` exits out code types
 * `pwd` show me the current directory
 * NAVIGATE TO THE FOLDER YOU WANT THE ENV IN: IDEALLY NOT INSIDE THE REPO FOLDER
 `cd /Users/aysuerdemir/Desktop/Stutter_DSI_Project`
