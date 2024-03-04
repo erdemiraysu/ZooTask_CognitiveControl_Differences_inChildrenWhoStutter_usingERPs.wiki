@@ -37,6 +37,12 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 My advise - understand all of it so you can set things up again
 TAKE NOTES FOR STEPS YOU HAVE TAKEN. 
 
+* You need to start by navigating into this project folder. If you run pwd to print your working directory in your terminal, you should be inside the folder we cloned down
+* `conda env create -f mac_environment.yml`
+* `conda init bash` to initialize a permanent shell 
+* `conda activate learn-env`
+* `conda env list`
+
 ## OPEN JUPYTER NOTEBOOK LOCALLY AND Git Basics:
 * **Git**: Git is a distributed version control system that tracks changes to files in a project. It allows developers to work on code independently, merge changes, and revert to previous versions.
 * **GitHub**: GitHub is a web-based platform that hosts Git repositories. It provides collaboration features like issue tracking, pull requests, and project management tools. Developers use GitHub to share code, collaborate on projects, and contribute to open-source software.
