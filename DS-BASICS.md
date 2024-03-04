@@ -82,7 +82,7 @@ Create a Branch: When you want to work on a new feature or fix a bug, you typica
 * Create a new directory for your repo by navigating to the appropriate directory
 
 ***
-
+* `brew install git`
 * Create a new folder `mkdir git_practice`
 * Go to the folder: `cd git_practice`
 * Initialize this folder as a git repository: `git init`
