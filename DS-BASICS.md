@@ -9,7 +9,8 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 * Support for Various Kernels: Jupyter Notebooks support multiple programming languages through different kernels, enabling users to work with languages such as Python, R, Julia, and more in the same notebook.
 * Collaboration: Notebooks can be easily shared and collaborated on through platforms like JupyterHub, GitHub, and Google Colab, fostering teamwork and knowledge sharing.
 
-* Open from Prep
+# OPEN NOTEBOOK
+* Open from Prep onto Colab
 * Connecting to a **hosted runtime** in Google Colab means establishing a connection between your Colab notebook and a remote virtual machine (VM) that is already set up with the necessary software and libraries for running your code.
 * `!pip freeze`
 * `!pip install`
