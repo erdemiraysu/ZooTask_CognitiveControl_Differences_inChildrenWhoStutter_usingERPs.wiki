@@ -10,3 +10,4 @@
 
 * **Autoregressive**: Then it gives the Probability distribution all the subsequent tokens. You normally choose the highest probability (dull). 
 ***
+![IMG_3665](https://github.com/erdemiraysu/ZooTask_CognitiveControl_Differences_inChildrenWhoStutter_usingERPs/assets/61121277/79e6e764-05f9-43cf-89aa-e3b02c1732c8)
