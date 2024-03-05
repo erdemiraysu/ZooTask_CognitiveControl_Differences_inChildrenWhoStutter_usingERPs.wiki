@@ -1,4 +1,8 @@
 ## Context of chatGBT: Transformer model
+![IMG_3665 2](https://github.com/erdemiraysu/ZooTask_CognitiveControl_Differences_inChildrenWhoStutter_usingERPs/assets/61121277/5bd991a1-4c08-4fec-8fb3-4f6668142d3e)
+
+
+
 * **Tokens**: words described as numbers, for example, cat is 42
 * **Embeddings**: The semantic context between words, the vectors so that for example cat would be close to lion. You need to get the whole context into account. The General purpose learning, attention. King is compared to all other tokens, 
 
@@ -10,4 +14,4 @@
 
 * **Autoregressive**: Then it gives the Probability distribution all the subsequent tokens. You normally choose the highest probability (dull). 
 ***
-![IMG_3665](https://github.com/erdemiraysu/ZooTask_CognitiveControl_Differences_inChildrenWhoStutter_usingERPs/assets/61121277/79e6e764-05f9-43cf-89aa-e3b02c1732c8)
+
