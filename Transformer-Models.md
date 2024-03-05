@@ -10,7 +10,9 @@
 
 "King me in checkers". The model will move king to a different space in this case, because of me and checkers. 
 
-* **Hidden Stacks**: How many artificial Neurons?: Using attention moving them around. They also have a feedforward model. After everything shifts we do attention again and it shifts even a bit more. Have a memory. The more stacks it has the more reasoning, it can know more. But it can get huge, cost comes in. (overfitting)
+* **Hidden States**: How many artificial Neurons?: Using attention moving them around. They also have a feedforward model. After everything shifts we do attention again and it shifts even a bit more. Have a memory. The more stacks it has the more reasoning, it can know more. But it can get huge, cost comes in. (overfitting). The hidden layers (hidden stacks) contain the internal representations of the input data. 
+
+* The decoder stack is responsible for generating the final output or prediction based on these representations.
 
 * **Autoregressive**: Then it gives the Probability distribution all the subsequent tokens. You normally choose the highest probability (dull). 
 ***
