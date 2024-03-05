@@ -2,10 +2,11 @@
 * **Tokens**: words described as numbers, for example, cat is 42
 * **Embeddings**: The semantic context between words, the vectors so that for example cat would be close to lion. You need to get the whole context into account. The General purpose learning, attention. King is compared to all other tokens, 
 
-- "I am the King of the world". (the and world changes the meaning of king). 3 vectors need to be brought together. You can take the average. Weighted average, so move the representation of king a bit. Choosing the worlds important to it. 
-- "King me in checkers". The model will move king to a different space in this case, because of me and checkers. 
+"I am the King of the world". (the and world changes the meaning of king). 3 vectors need to be brought together. You can take the average. Weighted average, so move the representation of king a bit. Choosing the worlds important to it. 
 
-- **Hidden Stacks**: How many artificial Neurons?: Using attention moving them around. They also have a feedforward model. After everything shifts we do attention again and it shifts even a bit more. Have a memory. 
+"King me in checkers". The model will move king to a different space in this case, because of me and checkers. 
 
-- **Autoregressive**: Then it gives the Probability distribution all the subsequent tokens. You normally choose the highest probability (dull). 
+* **Hidden Stacks**: How many artificial Neurons?: Using attention moving them around. They also have a feedforward model. After everything shifts we do attention again and it shifts even a bit more. Have a memory. 
+
+* **Autoregressive**: Then it gives the Probability distribution all the subsequent tokens. You normally choose the highest probability (dull). 
 ***
