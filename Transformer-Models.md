@@ -6,3 +6,6 @@
 - "King me in checkers". The model will move king to a different space in this case, because of me and checkers. 
 
 - Hidden Stacks: How many artificial Neurons?: Using attention moving them around. They also have a feedforward model. After everything shifts we do attention again and it shifts even a bit more. Have a memory. 
+
+- Autoregressive: Then it gives the Probability distribution all the subsequent tokens. You normally choose the highest probability (dull). 
+***
