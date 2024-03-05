@@ -43,8 +43,8 @@ Jupyter Notebooks are interactive computing environments that allow users to cre
 ![IMG_3669](https://github.com/erdemiraysu/ZooTask_CognitiveControl_Differences_inChildrenWhoStutter_usingERPs/assets/61121277/972b16f5-53e4-44fa-ac23-5c396d5e8dc4)
 
 
-* Named after the projects, specific packages and dependencies needed to perform a project. Switch between back and forth depending on the project. So much incompatibilities between packages and specific versions. (Conda has full system packages like java, pip is more limited). 
-* It needs this specific lunix version for example, then you need **docker container**. Conda cannot give that. The whole operating system - hardware part. 
+* Named after the projects, specific packages and dependencies needed to perform a project. Switch between back and forth depending on the project. So much incompatibilities between packages and specific versions. (Conda has full system packages like java, pip is more limited). Great with reproducibility, sharing, managing conflicts. Good for demos, simpler projects. 
+* It needs this specific lunix version for example, then you need **docker container**. Conda cannot give that. The whole operating system - hardware part docker includes. Heavier than virt env. 
 
 * Anaconda allows users to create and manage isolated environments, called conda environments, which contain different sets of packages and dependencies for different projects.
 * Virtual environments allow you to install project-specific dependencies without affecting the system-wide Python installation without affecting the system-wide Python installation.
