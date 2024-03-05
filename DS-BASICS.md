@@ -85,6 +85,10 @@ TAKE NOTES FOR STEPS YOU HAVE TAKEN.
 `python -m ipykernel install --user --name learn-env --display-name "Python (learn-env)"`
 ***It will be essential to run conda activate learn-env every time you start a new terminal window**
 
+* CHANGE THE KERNEL TOO BECAUSE: Python version used by the Jupyter Notebook kernel determines which Python interpreter executes the code cells in the notebook, regardless of the Python version installed in the virtual environment from which you launched the notebook.To ensure that the notebook uses the Python version from the virtual environment, you should select the corresponding kernel (which is associated with the virtual environment) when you launch the notebook or change the kernel to the one associated with the virtual environment after the notebook is opened. This way, the notebook will use the correct Python interpreter and environment for executing the code cells.
+
+
+
 * **Kernel as the Cooking Utensils:**
 Imagine you're in a kitchen preparing a meal. The kernel in this analogy represents the cooking utensils you use, such as pots, pans, knives, and cutting boards. These utensils are the essential tools you need to cook and prepare your meal.
 * **Virtual Environment as the Recipe Ingredients:**
