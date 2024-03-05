@@ -109,13 +109,15 @@ Create a Branch: When you want to work on a new feature or fix a bug, you typica
 * Go to the folder: `cd git_practice`
 * Initialize this folder as a git repository: `git init`
 * Make a change in README.md and `git pull origin` to make sure the local and remote are in synch.
-* Inside the folder directory `jupyter notebook` and manually add new and save OR
-* Create a new file like this: `jupyter notebook <NotebookName>.ipynb`
+* Inside the folder directory `jupyter notebook` and manually add new and save
 * Stage changes: `git add .` (stage all changes)  or specific `git add XXXX.ipynb`
 * Commit changes `git commit -m "added a new notebook"`
 * Push changes to remote `git push`
 * Check with `git status`
 * If you ever manually delete something from remote repo, make sure to use `git pull` so that local and remote are still in synch. Git pull automatically merges the changes with your local branch. 
+* Delete a local file: `rm hello.ipynb` add and commit the deletion: `git add hello.ipynb` `git commit -m "deleted"` then `git push`
+
+
 
 * See which branch you're in and all branches: `git branch`
 * To see all remote and local branches `git branch -a` 
