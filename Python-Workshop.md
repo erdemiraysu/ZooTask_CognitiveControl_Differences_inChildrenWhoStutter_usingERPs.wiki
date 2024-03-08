@@ -30,12 +30,32 @@ DICT:
 * Assign a value by key: etc..
 
 LOOPS:
-* Indexing through a collection, iterate over all the elements. The body must be indented. Indentation must be consistent!
+* Indexing through a collection, iterate over all the elements. The body must be indented. Indentation must be consistent! indent = 4 spaces. 
 
 `for elements in my_list:`
       `syntax`
 
+iterate over a dict keys:
+`for key in my_dict:
+   print(my_dict[key])`
 
+iterate over dict key, value pairs:
+`for key, value in my_dict.item():
+   print (my_dict[key])`
+
+return a tuple with index:
+`for idx, el in enumerate(my_list):
+   print (f"{idx +1 } - {el}")`
+
+Conditionals: 
+`If`
+
+`If` 
+`else`
+
+`If`
+`elif`
+`else`
 
 
 
