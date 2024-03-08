@@ -36,16 +36,16 @@ LOOPS:
       `syntax`
 
 iterate over a dict keys:
-`for key in my_dict:
-   print(my_dict[key])`
+`for key in my_dict:`
+   `print(my_dict[key])`
 
 iterate over dict key, value pairs:
-`for key, value in my_dict.item():
-   print (my_dict[key])`
+`for key, value in my_dict.item():`
+   `print (my_dict[key])`
 
 return a tuple with index:
-`for idx, el in enumerate(my_list):
-   print (f"{idx +1 } - {el}")`
+`for idx, el in enumerate(my_list):`
+   `print (f"{idx +1 } - {el}")`
 
 Conditionals: 
 `If`
