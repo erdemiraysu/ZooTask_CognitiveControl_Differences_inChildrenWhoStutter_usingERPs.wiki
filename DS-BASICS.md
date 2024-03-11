@@ -66,7 +66,7 @@ TAKE NOTES FOR STEPS YOU HAVE TAKEN.
 * ACTIVATE THE ENV: `conda activate newenv` MAKE SURE NEW ENV SHOWS UP IN THE COMMAND LINE
 * CHECK PYTHON VERSION: `python --version` 
 * CHECK LIST OF ALL PACKAGES: `conda list` 
-* INSTALL ANY OTHER PACKAGES e.g. `pip install numpy jupyter`
+* INSTALL ANY OTHER PACKAGES e.g. `conda install numpy jupyter`
 * INSTALL ipykernel `conda install ipykernel`
 * REGISTER THE KERNEL SPEC WITH JUPYTER: `ipython kernel install --user --name=newenv` YOU CAN PICK ANY NAME HERE -WHATEVER YOU WANT TO SHOW UP IN THE KERNEL.
 * Now newenv will be displayed in your list of kernels (no need to restart Jupyter Notebook — just reload the page in your browser)
