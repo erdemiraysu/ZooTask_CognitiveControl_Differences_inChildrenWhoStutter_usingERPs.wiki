@@ -81,8 +81,8 @@ TAKE NOTES FOR STEPS YOU HAVE TAKEN.
 * `conda env list`
 
 ## KERNEL vs ENVIRONMENT
-`conda activate learn-env`
-`python -m ipykernel install --user --name learn-env --display-name "Python (learn-env)"`
+* `conda activate learn-env`
+* `python -m ipykernel install --user --name learn-env --display-name "Python (learn-env)"`
 ***It will be essential to run conda activate learn-env every time you start a new terminal window**
 * This will create a new kernel using the Python version from your virtual environment.
 
