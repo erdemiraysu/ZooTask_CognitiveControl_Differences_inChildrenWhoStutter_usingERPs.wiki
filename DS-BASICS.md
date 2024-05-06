@@ -110,6 +110,9 @@ You can install an R kernel for Jupyter Notebook, such as the IRkernel, which al
 * **Branches**: They represent an independent line of development, allowing you to work on different features, experiments, or fixes without affecting the main codebase. Multiple developers can work on different branches simultaneously, allowing for parallel development. 
 Create a Branch: When you want to work on a new feature or fix a bug, you typically create a new branch in your local repository to isolate your changes. - Make Changes, Push Branch, Create a Merge Request, Review Process, Merge
 
+* **CLONE A BRANCH**: For example, if you want to clone the "develop" branch of a repository and name it "my-branch", you can use the following command:
+`git clone -b develop https://github.com/username/repository.git my-branch`
+
 ***
 * Create a New Git Repository "git_practice": Public + readme 
  -  Or create by using command line:
